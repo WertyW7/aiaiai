@@ -1,0 +1,10 @@
+# requirements.txt
+
+# Telegram Bot
+python-telegram-bot==20.7
+
+# HTTP клиент для NFT API
+aiohttp==3.9.1
+
+# Загрузка переменных окружения из .env (опционально)
+python-dotenv==1.0.0
